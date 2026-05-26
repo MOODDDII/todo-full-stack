@@ -1,0 +1,27 @@
+[
+  {
+    "id": "a74439cd-e951-4e15-baa6-837f739491a1",
+    "text": "Learn postgres",
+    "done": true
+  },
+  {
+    "id": "44d4ab1d-536b-47fa-9c5b-1a740a5d2fe9",
+    "text": "Make money",
+    "done": true
+  },
+  {
+    "id": "6dceaea6-ab3a-4dac-8d9c-d3bb7f291010",
+    "text": "Start buisnes",
+    "done": false
+  },
+  {
+    "id": "f46dc88e-0a23-4302-bfbb-d6e2848b991f",
+    "text": "Find a girlfriend",
+    "done": true
+  },
+  {
+    "id": "bf0024e7-49d3-40d3-95f8-96f97bf5d848",
+    "text": "Start a company",
+    "done": false
+  }
+]
